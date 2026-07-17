@@ -6,10 +6,9 @@ __pycache__/
 venv/
 *.egg-info/
 
-# Build
+# Build (dist/ с exe — в репозитории)
 build/
 build_tcl/
-dist/
 *.spec.bak
 
 # Local
